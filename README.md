@@ -3,7 +3,7 @@
 필드노트(opennoteworks.com)와 **연동만 하는 별도 독립 웹 게임**입니다.
 오픈소스/소스 코드가 아니라 배포용 정적 산출물(단일 HTML + PWA 자산)만 올라 있습니다.
 
-- 라이브: https://blue-sky80.github.io/sudoku-web/
+- 라이브: https://sudoku.opennoteworks.com/
 - 원래 앱: 「캐릭터 스도쿠 1000」(Pickle 미니앱 `0d1d14e4-874b-4052-85f4-e828313696fc`) v3.1.0
 - 문의: contact@opennoteworks.com
 - 개인정보처리방침: https://opennoteworks.com/apps/sudoku/privacy/
@@ -18,6 +18,7 @@
 | `icons/` | 192·512·maskable 512 아이콘 |
 | `og-image.png` | SNS/검색 미리보기 이미지(1024×500) |
 | `ads.txt` | AdSense 게시자 확인 (커스텀 도메인 연결 후 실효) |
+| `CNAME` | GitHub Pages 커스텀 도메인 `sudoku.opennoteworks.com` |
 | `robots.txt` · `sitemap.xml` | 검색 엔진 크롤링 허용 및 사이트맵 |
 
 ## 보안 · 개인정보
@@ -40,12 +41,12 @@ window.SUDOKU_ADS = { enabled: true, client: 'ca-pub-6474545957773014', slot: '�
 
 ## 검색엔진 등록 (사용자 확인 후)
 
-- Google Search Console: https://blue-sky80.github.io/sudoku-web/ · 사이트맵 `https://blue-sky80.github.io/sudoku-web/sitemap.xml`
-- 네이버 서치어드바이저: https://blue-sky80.github.io/sudoku-web/ · RSS/사이트맵 `https://blue-sky80.github.io/sudoku-web/sitemap.xml`
-- Daum 검색등록: https://blue-sky80.github.io/sudoku-web/
+- Google Search Console: https://sudoku.opennoteworks.com/ · 사이트맵 `https://sudoku.opennoteworks.com/sitemap.xml`
+- 네이버 서치어드바이저: https://sudoku.opennoteworks.com/ · RSS/사이트맵 `https://sudoku.opennoteworks.com/sitemap.xml`
+- Daum 검색등록: https://sudoku.opennoteworks.com/
 
-## 커스텀 도메인(sudoku.opennoteworks.com) 연결 시
+## 커스텀 도메인(sudoku.opennoteworks.com) — 2026-12-25 연결
 
-1. 가비아 DNS에 `CNAME` 레코드: 호스트 `sudoku`, 값 `blue-sky80.github.io`
-2. GitHub `sudoku-web` 저장소 Settings → Pages → Custom domain에 `sudoku.opennoteworks.com` 입력, `Enforce HTTPS` 켬
-3. `index.html`의 canonical·og:url·og:image·JSON-LD, `robots.txt`의 Sitemap, `sitemap.xml`의 loc를 새 주소로 갱신
+1. DNS: `opennoteworks.com` 네임서버가 Cloudflare라서 Cloudflare DNS에 `CNAME` 레코드 1줄 추가 — 이름 `sudoku`, 대상 `blue-sky80.github.io`, Proxy `DNS only`(회색 구름). 기존 루트·www·메일 레코드는 건드리지 않음
+2. GitHub `sudoku-web` 저장소 Settings → Pages → Custom domain `sudoku.opennoteworks.com` (저장소 루트 `CNAME` 파일과 같은 값), 인증서 발급 후 `Enforce HTTPS` 켬
+3. `index.html`의 canonical·og:url·og:image·JSON-LD, `robots.txt`의 Sitemap, `sitemap.xml`의 loc를 새 주소로 갱신(완료)
