@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blue-sky80.github.io/sudoku-web/sitemap.xml
