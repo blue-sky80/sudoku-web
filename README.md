@@ -4,7 +4,7 @@
 오픈소스/소스 코드가 아니라 배포용 정적 산출물(단일 HTML + PWA 자산)만 올라 있습니다.
 
 - 라이브: https://sudoku.opennoteworks.com/
-- 원래 앱: 「캐릭터 스도쿠 1000」(Pickle 미니앱 `0d1d14e4-874b-4052-85f4-e828313696fc`) v3.1.0
+- 원래 앱: 「캐릭터 스도쿠 1000」(Pickle 미니앱 `0d1d14e4-874b-4052-85f4-e828313696fc`) v4.0.0
 - 문의: contact@opennoteworks.com
 - 개인정보처리방침: https://opennoteworks.com/apps/sudoku/privacy/
 
@@ -12,9 +12,10 @@
 
 | 파일 | 역할 |
 |---|---|
-| `index.html` | 게임 본체(퍼즐 1,000판 데이터 포함) + PWA/SEO/소개 섹션 |
+| `index.html` | 게임 본체(퍼즐 1,000판 데이터 포함) + PWA/SEO/소개 섹션 + v4.0.0 동양 산수 디오라마 UI |
+| `assets/` | v4.0.0 배경 아트(WebP): `bg-world` 홈 · `bg-play` 플레이 · `bg-victory` 클리어 축하 |
 | `manifest.webmanifest` | PWA 매니페스트(이름·아이콘·standalone) |
-| `sw.js` | Service Worker — 오프라인 캐시(HTML·매니페스트·아이콘) |
+| `sw.js` | Service Worker — 오프라인 캐시(HTML·매니페스트·아이콘·배경 아트, `sudoku-web-v4`) |
 | `icons/` | 192·512·maskable 512 아이콘 |
 | `og-image.png` | SNS/검색 미리보기 이미지(1024×500) |
 | `ads.txt` | AdSense 게시자 확인 (커스텀 도메인 연결 후 실효) |

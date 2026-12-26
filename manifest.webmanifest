@@ -9,8 +9,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#e9e4fb",
-  "theme_color": "#ece7ff",
+  "background_color": "#f6ecd2",
+  "theme_color": "#f3e6c8",
   "categories": [
     "games",
     "puzzle"

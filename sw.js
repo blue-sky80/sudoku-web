@@ -3,14 +3,17 @@
  * 게임은 HTML 한 파일 안에 퍼즐 데이터까지 들어 있어, 한 번 캐시되면 오프라인에서도 다음 판까지 이어진다.
  * 업데이트할 때는 CACHE 버전을 올린다.
  */
-var CACHE = 'sudoku-web-v1';
+var CACHE = 'sudoku-web-v4';
 var CORE = [
   './',
   './index.html',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
-  './icons/icon-maskable-512.png'
+  './icons/icon-maskable-512.png',
+  './assets/bg-world.webp',
+  './assets/bg-play.webp',
+  './assets/bg-victory.webp'
 ];
 
 self.addEventListener('install', function (event) {
